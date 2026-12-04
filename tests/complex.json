@@ -1,0 +1,5 @@
+{"case_id":"complex-1","query":"demo","records":[
+ {"record_id":"c1","source":{"paper":"10.1/a","page":"p2","table":"T1"},"material":"LiCoO2","property":"specific capacity","value":"140","unit":"mAh/g"},
+ {"record_id":"c2","source":{"paper":"10.1/a","page":"p2","table":"T1"},"material":"LiCoO2","property":"specific capacity","value":"140.0","unit":"mAh g-1"},
+ {"record_id":"c3","source":{"paper":"10.1/b","page":"p3","table":"T2"},"material":"NCM811","property":"coulombic efficiency","value":"88.5","unit":"%","temperature":"25 C"}
+]}

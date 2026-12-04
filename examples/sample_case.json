@@ -1,0 +1,25 @@
+{
+  "case_id": "EXAMPLE-DEMO-001",
+  "_note": "示例输入（合成数据，仅用于演示接口与流程，不是任何正式测试案例，也不是真实论文数据）。",
+  "task": "把一批文献抽取记录清洗成可统计的数据表，保留来源与变更记录。",
+  "records": [
+    {"row_id": "r001", "文献标识": "10.1016/J.JPOWSOUR.2019.227001", "标题": "LiFePO4 cathode with carbon coating", "年份": "2019", "材料": "LiFePO4", "指标": "specific capacity", "数值": "158", "单位": "mAh g-1", "温度": "25 °C", "页码": "p.4", "表号": "Table 2", "原文": "the initial discharge capacity reaches 158 mAh g-1 at 0.2C"},
+    {"row_id": "r002", "paper": "10.1016/j.jpowsour.2019.227001", "title": "LiFePO4 cathode with carbon coating", "year": 2019, "material": "lithium iron phosphate", "property": "capacity", "value": "158.0", "unit": "mAh/g", "temperature": "298 K", "page": "p.4", "table": "Table 2"},
+    {"row_id": "r003", "paper": "10.1016/j.jpowsour.2019.227001", "material": "LiFePO4", "property": "capacity", "value": "158", "unit": "mAh/g", "temperature": "60 °C", "page": "p.5", "table": "Table 3", "note": "不同温度下的另一组实验"},
+    {"row_id": "r004", "paper": "10.1002/adma.202001234", "material": "TiO2", "property": "band gap", "value": "3,2", "unit": "eV", "page": "p.2", "table": "Table 1"},
+    {"row_id": "r005", "paper": "10.1002/adma.202001234", "material": "titania", "property": "Eg", "value": "3.20 ± 0.05", "unit": "eV", "page": "p.2", "table": "Table 1"},
+    {"row_id": "r006", "paper": "10.1021/acsami.8b01234", "material": "ZnO", "property": "electrical conductivity", "value": "1.2 × 10^3", "unit": "mS/cm", "page": "p.7", "table": "Table 4"},
+    {"row_id": "r007", "paper": "10.1021/acsami.8b01234", "material": "ZnO", "property": "conductivity", "value": "<0.01", "unit": "S cm-1", "page": "p.7"},
+    {"row_id": "r008", "paper": "10.1039/c8ta01234a", "material": "Fe2O3", "property": "young's modulus", "value": "180-220", "unit": "GPa", "page": "p.3", "table": "Table 1"},
+    {"row_id": "r009", "paper": "10.1039/c8ta01234a", "material": "hematite", "property": "thermal conductivity", "value": "12.5", "unit": "W m-1 K-1", "page": "p.3"},
+    {"row_id": "r010", "paper": "10.1016/j.apsusc.2021.150000", "material": "MoS2", "property": "carrier mobility", "value": "n.d.", "unit": "cm2/Vs", "page": "p.6"},
+    {"row_id": "r011", "paper": "10.1016/j.apsusc.2021.150000", "material": "MoS2", "property": "thickness-dependent mobility", "value": "35", "unit": "cm2 V-1 s-1", "page": "p.6"},
+    {"row_id": "r012", "paper": "10.1016/j.apsusc.2021.150000", "material": "MoS2", "property": "lattice constant", "value": "3.16", "unit": "angstrom", "page": "p.2", "table": "Table 1"},
+    {"row_id": "r013", "paper": "10.1016/j.carbon.2020.0001", "material": "graphene", "property": "sheet resistance", "value": "350", "unit": "ohm/sq", "page": "p.5"},
+    {"row_id": "r014", "paper": "10.1016/j.carbon.2020.0001", "material": "石墨烯", "property": "方阻", "value": "350", "unit": "Ω/sq", "page": "p.5"},
+    {"row_id": "r015", "paper": "10.1016/j.carbon.2020.0001", "material": "graphene", "property": "transmittance", "value": "91%", "unit": "%", "page": "p.5"},
+    {"row_id": "r016", "paper": "10.1016/j.nanoen.2022.0002", "material": "Si", "property": "specific capacity", "value": "3579", "unit": "mAh g-1", "page": "p.8", "table": "Table 5", "note": "理论值, 与实测值需区分"},
+    {"row_id": "r017", "paper": "10.1016/j.nanoen.2022.0002", "material": "Si", "property": "capacity retention", "value": "82.4", "unit": "percent", "page": "p.8"},
+    {"row_id": "r018", "paper": "10.1016/j.nanoen.2022.0002", "material": "Si", "property": "particle size", "value": "80", "unit": "nm", "page": "p.3", "table": "Table 1"}
+  ]
+}

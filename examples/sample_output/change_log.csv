@@ -1,0 +1,30 @@
+﻿record_id,field,before,after,rule_id,formula
+r001,value_canonical,158 mAh g-1,158 mAh/g,R-024,x 1  ->  mAh/g
+r001,temperature_K,25 °C,298.15,R-023,T[K] from 25 °C
+r002,material_name,lithium iron phosphate,LiFePO4,R-041,canonical=LiFePO4 key=lifepo4
+r002,value_canonical,158.0 mAh/g,158 mAh/g,R-024,x 1  ->  mAh/g
+r002,temperature_K,298 K,298,R-023,T[K] from 298 K
+r003,value_canonical,158 mAh/g,158 mAh/g,R-024,x 1  ->  mAh/g
+r003,temperature_K,60 °C,333.15,R-023,T[K] from 60 °C
+r004,value_canonical,"3,2 eV",3.2 eV,R-024,x 1  ->  eV
+r005,material_name,titania,TiO2,R-041,canonical=TiO2 key=tio2
+r005,value_canonical,3.20 ± 0.05 eV,3.2 eV,R-024,x 1  ->  eV
+r006,value_canonical,1.2 × 10^3 mS/cm,1.2 S/cm,R-024,x 0.001  ->  S/cm
+r007,value_canonical,<0.01 S cm-1,0.01 S/cm,R-024,x 1  ->  S/cm
+r008,value_canonical,180-220 GPa,None GPa,R-024,x 1  ->  GPa
+r009,material_name,hematite,Fe2O3,R-041,canonical=Fe2O3 key=fe2o3
+r009,value_canonical,12.5 W m-1 K-1,12.5 W/(m*K),R-024,x 1  ->  W/(m*K)
+r011,property_key,thickness-dependent mobility,mobility,R-030,match=alias_substring
+r011,value_canonical,35 cm2 V-1 s-1,35 cm^2/(V*s),R-024,x 1  ->  cm^2/(V*s)
+r012,value_canonical,3.16 angstrom,3.16 angstrom,R-024,x 1  ->  angstrom
+r013,value_canonical,350 ohm/sq,350 ohm/sq,R-024,x 1  ->  ohm/sq
+r014,material_name,石墨烯,graphene,R-041,canonical=graphene key=graphene
+r014,value_canonical,350 Ω/sq,350 ohm/sq,R-024,x 1  ->  ohm/sq
+r015,value_num,91%,91,R-010,embedded_number
+r015,value_canonical,91% %,91 %,R-024,x 1  ->  %
+r016,value_canonical,3579 mAh g-1,3579 mAh/g,R-024,x 1  ->  mAh/g
+r017,value_canonical,82.4 percent,82.4 %,R-024,x 1  ->  %
+r018,value_canonical,80 nm,80 nm,R-024,x 1  ->  nm
+r002,row_status,ok,exact_duplicate,R-050,merged_into=r001
+r004,row_status,ok,exact_duplicate,R-050,merged_into=r005
+r014,row_status,ok,exact_duplicate,R-050,merged_into=r013

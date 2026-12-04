@@ -1,0 +1,1 @@
+{"case_id":"nested-1","inputs":{"tables":[{"name":"T1","rows":[{"material":"ZnO","property":"band gap","value":"3.37","unit":"eV"},{"material":"ZnO","property":"band gap","value":"3.37","unit":"eV"}]},{"name":"T2","rows":[{"material":"ZnO","property":"lattice constant","value":"3.25","unit":"angstrom"}]}]}}

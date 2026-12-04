@@ -1,0 +1,29 @@
+{
+  "mapped": {
+    "row_id": "record_id",
+    "文献标识": "paper_id",
+    "标题": "title",
+    "年份": "year",
+    "材料": "material_raw",
+    "指标": "property_raw",
+    "数值": "value_raw",
+    "单位": "unit_raw",
+    "温度": "temperature_raw",
+    "页码": "page",
+    "表号": "table",
+    "原文": "quote",
+    "paper": "paper_id",
+    "title": "title",
+    "year": "year",
+    "material": "material_raw",
+    "property": "property_raw",
+    "value": "value_raw",
+    "unit": "unit_raw",
+    "temperature": "temperature_raw",
+    "page": "page",
+    "table": "table",
+    "note": "notes"
+  },
+  "unmapped": [],
+  "ambiguous": {}
+}

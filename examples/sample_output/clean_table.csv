@@ -1,0 +1,16 @@
+﻿record_id,row_status,dup_group,merged_into,flag,missing_fields,paper_id,doi,title,year,journal,material_raw,material_name,material_key,property_raw,property_key,property_label,quantity_kind,value_raw,value_num,value_low,value_high,value_sd,value_op,unit_raw,unit_canonical,value_canonical,value_canonical_low,value_canonical_high,conversion_factor,conversion_formula,conversion_status,temperature_raw,temperature_K,pressure_raw,pressure_MPa,atmosphere,method,sample_form,dopant,same_property_different_condition,condition_missing
+r009,ok,,,,,10.1039/c8ta01234a,,,,,hematite,Fe2O3,fe2o3,thermal conductivity,thermal_conductivity,热导率,thermal_conductivity,12.5,12.5,,,,eq,W m-1 K-1,W/(m*K),12.5,,,1,x 1  ->  W/(m*K),converted,,,,,,,,,,1
+r008,ok,,,,,10.1039/c8ta01234a,,,,,Fe2O3,Fe2O3,fe2o3,young's modulus,youngs_modulus,杨氏模量,pressure,180-220,,180,220,,range,GPa,GPa,,180,220,1,x 1  ->  GPa,converted,,,,,,,,,,1
+r013,ok,r013,,,,10.1016/j.carbon.2020.0001,,,,,graphene,graphene,graphene,sheet resistance,sheet_resistance,方阻,sheet_resistance,350,350,,,,eq,ohm/sq,ohm/sq,350,,,1,x 1  ->  ohm/sq,converted,,,,,,,,,,1
+r015,ok,,,,,10.1016/j.carbon.2020.0001,,,,,graphene,graphene,graphene,transmittance,transmittance,透过率,fraction,91%,91,,,,eq,%,%,91,,,1,x 1  ->  %,converted,,,,,,,,,,1
+r001,ok,r001,,,,10.1016/J.JPOWSOUR.2019.227001,,LiFePO4 cathode with carbon coating,2019,,LiFePO4,LiFePO4,lifepo4,specific capacity,specific_capacity,比容量,capacity,158,158,,,,eq,mAh g-1,mAh/g,158,,,1,x 1  ->  mAh/g,converted,25 °C,298.15,,,,,,,1,
+r003,ok,,,,,10.1016/j.jpowsour.2019.227001,,,,,LiFePO4,LiFePO4,lifepo4,capacity,specific_capacity,比容量,capacity,158,158,,,,eq,mAh/g,mAh/g,158,,,1,x 1  ->  mAh/g,converted,60 °C,333.15,,,,,,,1,
+r012,ok,,,,,10.1016/j.apsusc.2021.150000,,,,,MoS2,MoS2,mos2,lattice constant,lattice_constant,晶格常数,length,3.16,3.16,,,,eq,angstrom,angstrom,3.16,,,1,x 1  ->  angstrom,converted,,,,,,,,,,1
+r010,ok,,,,,10.1016/j.apsusc.2021.150000,,,,,MoS2,MoS2,mos2,carrier mobility,mobility,迁移率,mobility,n.d.,,,,,,cm2/Vs,,,,,,,no_value,,,,,,,,,,1
+r011,ok,,,,,10.1016/j.apsusc.2021.150000,,,,,MoS2,MoS2,mos2,thickness-dependent mobility,mobility,迁移率,mobility,35,35,,,,eq,cm2 V-1 s-1,cm^2/(V*s),35,,,1,x 1  ->  cm^2/(V*s),converted,,,,,,,,,,1
+r018,ok,,,,,10.1016/j.nanoen.2022.0002,,,,,Si,Si,si,particle size,particle_size,粒径,length,80,80,,,,eq,nm,nm,80,,,1,x 1  ->  nm,converted,,,,,,,,,,1
+r017,ok,,,,,10.1016/j.nanoen.2022.0002,,,,,Si,Si,si,capacity retention,retention,容量保持率,fraction,82.4,82.4,,,,eq,percent,%,82.4,,,1,x 1  ->  %,converted,,,,,,,,,,1
+r016,ok,,,,,10.1016/j.nanoen.2022.0002,,,,,Si,Si,si,specific capacity,specific_capacity,比容量,capacity,3579,3579,,,,eq,mAh g-1,mAh/g,3579,,,1,x 1  ->  mAh/g,converted,,,,,,,,,,1
+r005,ok,r005,,,,10.1002/adma.202001234,,,,,titania,TiO2,tio2,Eg,band_gap,带隙,energy_per_particle,3.20 ± 0.05,3.2,,,0.05,eq,eV,eV,3.2,,,1,x 1  ->  eV,converted,,,,,,,,,,1
+r007,ok,,,,,10.1021/acsami.8b01234,,,,,ZnO,ZnO,zno,conductivity,electrical_conductivity,电导率,conductivity,<0.01,0.01,,,,<,S cm-1,S/cm,0.01,,,1,x 1  ->  S/cm,converted,,,,,,,,,,1
+r006,ok,,,,,10.1021/acsami.8b01234,,,,,ZnO,ZnO,zno,electrical conductivity,electrical_conductivity,电导率,conductivity,1.2 × 10^3,1200,,,,eq,mS/cm,S/cm,1.2,,,0.001,x 0.001  ->  S/cm,converted,,,,,,,,,,1
